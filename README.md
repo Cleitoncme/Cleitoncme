@@ -28,5 +28,5 @@ Também estou desenvolvendo pequenos sites personalizados
 Desenvolvida principalmente em TypeScript, com JavaScript e scripts Shell, usando NestJS e PostgreSQL.
 
 - [Delivery MHS](https://github.com/Cleitoncme/delivery_mhs)\
-Protótipo de plataforma de delivery local para múltiplas lojas, com dados fictícios _(por enquanto rsrs)_, o objetivo é integrar a um ERP (CHERP) através da colletion de API fornecida e assim somar ao portifólio da empresa on trabalho.\
+Protótipo de plataforma de delivery local para múltiplas lojas, com dados fictícios _(por enquanto rsrs)_, o objetivo é integrar a um ERP (CHERP) através da colletion de API fornecida e assim somar ao portifólio da empresa onde trabalho.\
 Desenvolvido em TypeScript, JavaScript e CSS, usando Next.js, React e PostgreSQL em Docker.
