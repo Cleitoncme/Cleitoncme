@@ -1,4 +1,4 @@
-# Olá, eu sou o Cleiton 👋
+# Olá, eu sou o Cleiton Echer 👋
 
 Atuo como técnico em suporte a sistemas e estudo desenvolvimento back-end.\
 Nos meus projetos, pratico a criação de APIs, a integração com bancos de dados
